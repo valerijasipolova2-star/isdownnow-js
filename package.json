@@ -17,5 +17,10 @@
     "latency"
   ],
   "author": "isdownnow-network (https://isdownnow.com)",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/ext-apps": "^2.2.0",
+    "zod": "^4.6.7"
+  }
 }
